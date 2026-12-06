@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=LED_GREEN Pin=ESP1-8
+Added Pin To Net: NetName=LED_RED Pin=ESP1-8
+Added Pin To Net: NetName=LED_GREEN Pin=ESP1-9
+Added Pin To Net: NetName=LED_YELLOW Pin=ESP1-10

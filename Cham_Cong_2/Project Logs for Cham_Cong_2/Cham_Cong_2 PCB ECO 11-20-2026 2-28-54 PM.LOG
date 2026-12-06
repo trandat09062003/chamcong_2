@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=BTN_DELETE Pin=B2-1
+Removed Pin From Net: NetName=BTN_SYNC Pin=B3-1
+Added Pin To Net: NetName=BTN_SYNC Pin=B2-1
+Added Pin To Net: NetName=BTN_DELETE Pin=B3-1

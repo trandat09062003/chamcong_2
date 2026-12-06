@@ -1,0 +1,35 @@
+Removed Pin From Net: NetName=BTN_ENROLL Pin=B1-1
+Removed Pin From Net: NetName=GND Pin=B1-2
+Removed Pin From Net: NetName=BTN_SYNC Pin=B2-1
+Removed Pin From Net: NetName=GND Pin=B2-2
+Removed Pin From Net: NetName=BTN_DELETE Pin=B3-1
+Removed Pin From Net: NetName=GND Pin=B3-2
+Removed Member From Class: ClassName=Cham_Cong_2 Member=B1
+Removed Member From Class: ClassName=Cham_Cong_2 Member=B2
+Removed Member From Class: ClassName=Cham_Cong_2 Member=B3
+Added Component: Designator=BT1(Nut Nhan 4 Chan Cam 6x6)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004584"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Nút Nh?n 4 Chân 6x6x5MM DIP"; VariantName = "[No Variations]"
+Added Component: Designator=BT2(Nut Nhan 4 Chan Cam 6x6)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004584"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Nút Nh?n 4 Chân 6x6x5MM DIP"; VariantName = "[No Variations]"
+Added Component: Designator=BT3(Nut Nhan 4 Chan Cam 6x6)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004584"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Nút Nh?n 4 Chân 6x6x5MM DIP"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=BTN_ENROLL Pin=BT1-1
+Added Pin To Net: NetName=BTN_ENROLL Pin=BT1-1
+Added Pin To Net: NetName=GND Pin=BT1-2
+Added Pin To Net: NetName=GND Pin=BT1-2
+Added Pin To Net: NetName=BTN_SYNC Pin=BT2-1
+Added Pin To Net: NetName=BTN_SYNC Pin=BT2-1
+Added Pin To Net: NetName=GND Pin=BT2-2
+Added Pin To Net: NetName=GND Pin=BT2-2
+Added Pin To Net: NetName=BTN_DELETE Pin=BT3-1
+Added Pin To Net: NetName=BTN_DELETE Pin=BT3-1
+Added Pin To Net: NetName=GND Pin=BT3-2
+Added Pin To Net: NetName=GND Pin=BT3-2
+Change Class Name : Old Net Name=Cham_Cong_2 New Net Name=Cham_Cong_3
+Added Member To Class: ClassName=Cham_Cong_3 Member=Component BT1 Button 4P 6x6 DIP
+Added Member To Class: ClassName=Cham_Cong_3 Member=Component BT2 Button 4P 6x6 DIP
+Added Member To Class: ClassName=Cham_Cong_3 Member=Component BT3 Button 4P 6x6 DIP
+Added Member To Class: ClassName=Cham_Cong_3 Member=Component J1 ZA620_M5

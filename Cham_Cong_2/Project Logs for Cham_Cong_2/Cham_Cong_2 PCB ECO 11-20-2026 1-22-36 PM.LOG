@@ -1,0 +1,318 @@
+Added Component: Designator=B1(SW_PTS_647_SN50_SMTR2_LFS)
+Add component (AddParameter): Name = "Category"; Value = "Tactile Switches"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5Description"; Value = "LINK SP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5URL"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6Description"; Value = "MADE BY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6URL"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Resistance"; Value = "100mO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Electrical Life"; Value = "100kcycles"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "EAR99"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8536.50.90.40"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Insulation Resistance"; Value = "100MO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2019-06-11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK MUA"; Value = "https://linhkien.cxtvn.com/11090-nut-nhan-smd-4p-45x45x5mm-10c.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK SP"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MADE BY"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "C&K Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PTS647SM50SMTR2LFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Current Rating"; Value = "50mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "70°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Voltage Rating (DC)"; Value = "12V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Force"; Value = "2.26N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing"; Value = "1=0.3, 10=0.257, 25=0.24, 100=0.2151, 250=0.19936, 500=0.18812 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schedule B"; Value = "8536509065, 8536509065|8536509065, 8536509065|8536509065|8536509065, 8536509065|8536509065|8536509065|8536509065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock"; Value = "16284"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "108-PTS647SM50SMTR2LFSCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Throw Configuration"; Value = "SPST"; VariantName = "[No Variations]"
+Added Component: Designator=B2(SW_PTS_647_SN50_SMTR2_LFS)
+Add component (AddParameter): Name = "Category"; Value = "Tactile Switches"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5Description"; Value = "LINK SP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5URL"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6Description"; Value = "MADE BY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6URL"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Resistance"; Value = "100mO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Electrical Life"; Value = "100kcycles"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "EAR99"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8536.50.90.40"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Insulation Resistance"; Value = "100MO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2019-06-11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK MUA"; Value = "https://linhkien.cxtvn.com/11090-nut-nhan-smd-4p-45x45x5mm-10c.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK SP"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MADE BY"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "C&K Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PTS647SM50SMTR2LFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Current Rating"; Value = "50mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "70°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Voltage Rating (DC)"; Value = "12V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Force"; Value = "2.26N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing"; Value = "1=0.3, 10=0.257, 25=0.24, 100=0.2151, 250=0.19936, 500=0.18812 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schedule B"; Value = "8536509065, 8536509065|8536509065, 8536509065|8536509065|8536509065, 8536509065|8536509065|8536509065|8536509065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock"; Value = "16284"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "108-PTS647SM50SMTR2LFSCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Throw Configuration"; Value = "SPST"; VariantName = "[No Variations]"
+Added Component: Designator=B3(SW_PTS_647_SN50_SMTR2_LFS)
+Add component (AddParameter): Name = "Category"; Value = "Tactile Switches"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-180017464.pdf?src-supplier=IHS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-117317067.pdf?src-supplier=Future+Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.octopart.com:443/PTS647SM50SMTR2LFS-C%26K-Components-datasheet-145017121.pdf?src-supplier=Electro+Sonic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.octopart.com:443/PTS-647-SM50-SMTR2-LFS-C%26K-Components-datasheet-119449707.pdf?src-supplier=RS+(Formerly+Allied+Electronics)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5Description"; Value = "LINK SP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5URL"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6Description"; Value = "MADE BY"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6URL"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Resistance"; Value = "100mO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Electrical Life"; Value = "100kcycles"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "EAR99"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8536.50.90.40"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "2.9mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Insulation Resistance"; Value = "100MO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2019-06-11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "4.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "Production"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK MUA"; Value = "https://linhkien.cxtvn.com/11090-nut-nhan-smd-4p-45x45x5mm-10c.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LINK SP"; Value = "https://www.digikey.vn/en/products/detail/c-k/PTS647SM50SMTR2-LFS/9649858"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MADE BY"; Value = "HOANGBEU"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "C&K Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "PTS647SM50SMTR2LFS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Current Rating"; Value = "50mA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "70°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Voltage Rating (DC)"; Value = "12V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Positions"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Force"; Value = "2.26N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing"; Value = "1=0.3, 10=0.257, 25=0.24, 100=0.2151, 250=0.19936, 500=0.18812 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schedule B"; Value = "8536509065, 8536509065|8536509065, 8536509065|8536509065|8536509065, 8536509065|8536509065|8536509065|8536509065"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock"; Value = "16284"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "DigiKey"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "108-PTS647SM50SMTR2LFSCT-ND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "Solder"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Throw Configuration"; Value = "SPST"; VariantName = "[No Variations]"
+Added Component: Designator=C1(tu hoa 5mm)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001347"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 100uF 16V 5x7MM"; VariantName = "[No Variations]"
+Added Component: Designator=C2(tu gom)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004761"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? g?m 104 100nF 50V"; VariantName = "[No Variations]"
+Added Component: Designator=ESP1(ESP32 WROOM 32 KIT)
+Added Component: Designator=J1(JST_SM08B-SRSS-TB(LF)(SN))
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SM08B-SRSS-TB%20(LF)(SN)/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "JST Sales"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SM08B-SRSS-TB (LF)(SN)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SM08B-SRSS-TB%20(LF)(SN)/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(KF128-3.81-2P)
+Added Component: Designator=l1(led 5mm red)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/151051RS11000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link origin"; Value = "https://www.digikey.vn/en/products/detail/w%C3%BCrth-elektronik/151051RS11000/4490012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Vietnam"; Value = "https://linhkienchatluong.vn/urlled-don-5mm---f5/led-5mm-do-than-trong-suot-sieu-sang-chan-dai-27mm-10-chiec_sp1976_ct1888.aspx"; VariantName = "[No Variations]"
+Added Component: Designator=L2(led 5mm green)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/151051RS11000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link origin"; Value = "https://www.digikey.vn/en/products/detail/w%C3%BCrth-elektronik/151051RS11000/4490012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Vietnam"; Value = "https://nshopvn.com/product/led-duc-5mm-xanh-la-xanh-duong-do-trang-vang/"; VariantName = "[No Variations]"
+Added Component: Designator=l3(led 5mm yellow)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.we-online.com/components/products/datasheet/151051RS11000.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link origin"; Value = "https://www.digikey.vn/en/products/detail/w%C3%BCrth-elektronik/151051RS11000/4490012"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Vietnam"; Value = "https://dientu360.com/led-5mm-phu-mau-10c"; VariantName = "[No Variations]"
+Added Component: Designator=LCD1(LCD1602+i2c)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://www.alldatasheet.com/html-pdf/1574132/CRYSTAIFONTZ/LCD-1602A/1009/1/LCD-1602A.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Vietnam"; Value = "https://linhkienchatluong.vn/urllcd1602/lcd1602-5v-16x2-xanh-duong_sp2000_ct3888.aspx"; VariantName = "[No Variations]"
+Added Component: Designator=M1(MICRO-SD-CARD-READER_2026-11-20)
+Add component (AddParameter): Name = "Designer"; Value = "Kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Origin"; Value = "https://easyeda.com/editor#id=!9fd4621360d6479283006626505c33e7"; VariantName = "[No Variations]"
+Added Component: Designator=R1(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=R2(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=R3(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=R4(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=R5(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=R6(tro vach 1/4w)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007390"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? V?ch 1/4w 5% 1k"; VariantName = "[No Variations]"
+Added Component: Designator=U1(MODULE DS3231)
+Add component (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Designer"; Value = "Kata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Link Origin"; Value = "https://www.snapeda.com/parts/TC00500/YKS/view-part/?ref=search&t=DS3231%20MODULE&ab_test_case=b"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "YKS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TC00500"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=ESP1-16
+Added Pin To Net: NetName=+3V3 Pin=J1-8
+Added Pin To Net: NetName=+3V3 Pin=R1-1
+Added Pin To Net: NetName=+3V3 Pin=R2-1
+Added Pin To Net: NetName=+3V3 Pin=R6-1
+Added Pin To Net: NetName=+3V3 Pin=U1-5
+Added Net: Name=+3V3
+Added Pin To Net: NetName=AS608_RX Pin=ESP1-22
+Added Pin To Net: NetName=AS608_RX Pin=J1-6
+Added Net: Name=AS608_RX
+Added Pin To Net: NetName=AS608_TX Pin=ESP1-21
+Added Pin To Net: NetName=AS608_TX Pin=J1-7
+Added Net: Name=AS608_TX
+Added Pin To Net: NetName=BTN_DELETE Pin=B2-1
+Added Pin To Net: NetName=BTN_DELETE Pin=ESP1-5
+Added Pin To Net: NetName=BTN_DELETE Pin=R2-2
+Added Net: Name=BTN_DELETE
+Added Pin To Net: NetName=BTN_ENROLL Pin=B1-1
+Added Pin To Net: NetName=BTN_ENROLL Pin=ESP1-4
+Added Pin To Net: NetName=BTN_ENROLL Pin=R1-2
+Added Net: Name=BTN_ENROLL
+Added Pin To Net: NetName=BTN_SYNC Pin=B3-1
+Added Pin To Net: NetName=BTN_SYNC Pin=ESP1-6
+Added Pin To Net: NetName=BTN_SYNC Pin=R6-2
+Added Net: Name=BTN_SYNC
+Added Pin To Net: NetName=GND Pin=B1-2
+Added Pin To Net: NetName=GND Pin=B2-2
+Added Pin To Net: NetName=GND Pin=B3-2
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=ESP1-17
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=J2-2
+Added Pin To Net: NetName=GND Pin=l1-K
+Added Pin To Net: NetName=GND Pin=L2-K
+Added Pin To Net: NetName=GND Pin=l3-K
+Added Pin To Net: NetName=GND Pin=LCD1-1
+Added Pin To Net: NetName=GND Pin=M1-1
+Added Pin To Net: NetName=GND Pin=U1-6
+Added Net: Name=GND
+Added Pin To Net: NetName=I2C_SCL Pin=ESP1-29
+Added Pin To Net: NetName=I2C_SCL Pin=LCD1-4
+Added Pin To Net: NetName=I2C_SCL Pin=U1-3
+Added Net: Name=I2C_SCL
+Added Pin To Net: NetName=I2C_SDA Pin=ESP1-26
+Added Pin To Net: NetName=I2C_SDA Pin=LCD1-3
+Added Pin To Net: NetName=I2C_SDA Pin=U1-4
+Added Net: Name=I2C_SDA
+Added Pin To Net: NetName=LED_GREEN Pin=ESP1-8
+Added Pin To Net: NetName=LED_GREEN Pin=R4-1
+Added Net: Name=LED_GREEN
+Added Pin To Net: NetName= LED_RED Pin=ESP1-9
+Added Net: Name= LED_RED
+Added Pin To Net: NetName=LED_RED Pin=R3-1
+Added Net: Name=LED_RED
+Added Pin To Net: NetName= LED_YELLOW Pin=ESP1-10
+Added Net: Name= LED_YELLOW
+Added Pin To Net: NetName=LED_YELLOW Pin=R5-1
+Added Net: Name=LED_YELLOW
+Added Pin To Net: NetName=Netl1_A Pin=l1-A
+Added Pin To Net: NetName=Netl1_A Pin=R3-2
+Added Net: Name=Netl1_A
+Added Pin To Net: NetName=NetL2_A Pin=L2-A
+Added Pin To Net: NetName=NetL2_A Pin=R4-2
+Added Net: Name=NetL2_A
+Added Pin To Net: NetName=Netl3_A Pin=l3-A
+Added Pin To Net: NetName=Netl3_A Pin=R5-2
+Added Net: Name=Netl3_A
+Added Pin To Net: NetName= SD_CS Pin=ESP1-23
+Added Net: Name= SD_CS
+Added Pin To Net: NetName=SD_CS Pin=M1-6
+Added Net: Name=SD_CS
+Added Pin To Net: NetName=SD_MISO Pin=ESP1-25
+Added Pin To Net: NetName=SD_MISO Pin=M1-3
+Added Net: Name=SD_MISO
+Added Pin To Net: NetName= SD_MOSI Pin=ESP1-30
+Added Net: Name= SD_MOSI
+Added Pin To Net: NetName=SD_MOSI Pin=M1-4
+Added Net: Name=SD_MOSI
+Added Pin To Net: NetName= SD_SCK Pin=ESP1-24
+Added Net: Name= SD_SCK
+Added Pin To Net: NetName=SD_SCK Pin=M1-5
+Added Net: Name=SD_SCK
+Added Pin To Net: NetName=VCC Pin=C1-1
+Added Pin To Net: NetName=VCC Pin=C2-1
+Added Pin To Net: NetName=VCC Pin=ESP1-15
+Added Pin To Net: NetName=VCC Pin=J2-1
+Added Pin To Net: NetName=VCC Pin=LCD1-2
+Added Pin To Net: NetName=VCC Pin=M1-2
+Added Net: Name=VCC
+Added Class: Name=Cham_Cong_2
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
