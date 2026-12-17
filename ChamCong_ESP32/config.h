@@ -20,7 +20,7 @@
 
 // URL Web App của Google Apps Script (Đã triển khai dưới dạng "Anyone" có quyền truy cập)
 // Định dạng: https://script.google.com/macros/s/AKfycbx.../exec
-#define GOOGLE_SCRIPT_URL   "https://script.google.com/macros/s/AKfycbwa7cMR4wckNZBsxo9MyIEXpqZFOisqzUTBsoK3tSsTNrZF4V5uwr295_Fml_WbM7jF/exec"
+#define GOOGLE_SCRIPT_URL   "https://script.google.com/macros/s/AKfycbxJlQo9Z1cOroVHqJxotF6mKd8FkJtTCFPjqmq_s0UsjId7nlcxa4Qxy1OfOK9DbOse/exec"
 
 // ==========================================
 // 2. ĐỊNH NGHĨA CHÂN NGOẠI VI (PINOUT ESP32 30-PIN)

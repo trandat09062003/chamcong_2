@@ -55,7 +55,7 @@ function doPost(e) {
     var fingerId = postData.finger_id || "N/A";
     var mssv     = postData.mssv      || "N/A";
     var fullName = postData.name      || "Chua Dang Ky";
-    var className= postData.class_name|| "DTVT-K18";
+    var className= postData.class_name|| "-";
     var timeStr  = postData.timestamp  || Utilities.formatDate(new Date(), "GMT+7", "yyyy-MM-dd HH:mm:ss");
     var status   = postData.status    || "Dung gio";
     var syncMode = postData.sync_mode || "Direct WiFi"; // "Direct WiFi" hoặc "Sync from SD"

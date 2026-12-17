@@ -14,6 +14,7 @@
  */
 
 #include <WiFi.h>
+#include <ESPmDNS.h>
 #include <HTTPClient.h>
 #include <WiFiClientSecure.h>
 #include <Wire.h>
@@ -604,7 +605,7 @@ void processFingerprintScanning() {
     // Trường hợp ID có trên cảm biến nhưng chưa khai báo tên
     snprintf(mssvStr, sizeof(mssvStr), "SV_%03d", matchedId);
     snprintf(nameStr, sizeof(nameStr), "Sinh Vien %d", matchedId);
-    strncpy(classStr, "K18", sizeof(classStr));
+    strncpy(classStr, "-", sizeof(classStr));
   }
 
   // Lấy thời gian từ RTC DS3231
@@ -743,6 +744,7 @@ void setup() {
   lcd.setCursor(0, 0);
   lcd.print("Ket noi WiFi...");
   WiFi.mode(WIFI_STA);
+  WiFi.mode(WIFI_STA); // Chỉ kết nối WiFi, không phát AP khi đã có mạng
   WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
 
   unsigned long startWifi = millis();
@@ -753,11 +755,20 @@ void setup() {
 
   if (WiFi.status() == WL_CONNECTED) {
     digitalWrite(LED_YELLOW_PIN, HIGH); // Báo WiFi đã kết nối thành công ngay lập tức
+    if (MDNS.begin("chamcong")) {
+      Serial.println(F("[WEB] Truy cap web tai: http://chamcong.local"));
+    }
     Serial.printf("\n[WIFI] Ket noi THANH CONG! IP: %s\n", WiFi.localIP().toString().c_str());
     lcd.setCursor(0, 1);
     lcd.print("WiFi Connected!");
-    digitalWrite(LED_GREEN_PIN, HIGH); // Bật sáng LED Xanh suốt quá trình xác nhận điểm danh
-  beepSuccess();
+    // Tự động đồng bộ giờ chuẩn từ Internet (NTP GMT+7) cho RTC DS3231
+    configTime(7 * 3600, 0, "time.google.com", "pool.ntp.org");
+    struct tm timeinfo;
+    if (getLocalTime(&timeinfo, 8000) && isRtcReady) {
+      rtc.adjust(DateTime(timeinfo.tm_year + 1900, timeinfo.tm_mon + 1, timeinfo.tm_mday,
+                          timeinfo.tm_hour, timeinfo.tm_min, timeinfo.tm_sec));
+      Serial.println(F("[RTC] Da dong bo gio chuan NTP (GMT+7) thanh cong!"));
+    }
     delay(1000);
     // Thử đồng bộ hàng đợi cũ ngay sau khi có mạng
     syncOfflineQueue();
@@ -765,6 +776,8 @@ void setup() {
     Serial.println(F("\n[WIFI] Ket noi that bai! Hoat dong o che do OFFLINE."));
     lcd.setCursor(0, 1);
     lcd.print("Offline Mode!");
+    WiFi.mode(WIFI_AP);
+    WiFi.softAP("ChamCong_ESP32", "12345678"); // Chỉ phát WiFi dự phòng khi mất mạng
     beepWarning();
     delay(1500);
   }
@@ -776,7 +789,9 @@ void setup() {
 // VÒNG LẶP CHÍNH (LOOP)
 // ==========================================
 void loop() {
-  digitalWrite(LED_RED_PIN, HIGH); // Đảm bảo đèn báo nguồn luôn sáng
+  bool wifiOk = (WiFi.status() == WL_CONNECTED);
+  digitalWrite(LED_YELLOW_PIN, wifiOk ? HIGH : LOW); // Có WiFi -> Chỉ Vàng sáng
+  digitalWrite(LED_RED_PIN, wifiOk ? LOW : HIGH);     // Mất WiFi -> Chỉ Xanh sáng
 
   // 1. Kiểm tra các nút nhấn chức năng
   if (digitalRead(BTN_ENROLL_PIN) == LOW) {
@@ -810,7 +825,9 @@ void loop() {
   }
 
   // 4. Cập nhật màn hình LCD ở trạng thái chờ
-  digitalWrite(LED_YELLOW_PIN, (WiFi.status() == WL_CONNECTED) ? HIGH : LOW);
+  bool wifiOkInit = (WiFi.status() == WL_CONNECTED);
+  digitalWrite(LED_YELLOW_PIN, wifiOkInit ? HIGH : LOW);
+  digitalWrite(LED_RED_PIN, wifiOkInit ? LOW : HIGH);
   updateIdleDisplay();
 
   // 5. Kiểm tra và xử lý quét vân tay điểm danh
