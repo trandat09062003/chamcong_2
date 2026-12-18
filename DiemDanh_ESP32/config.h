@@ -14,13 +14,13 @@
 // ==========================================
 // 1. CẤU HÌNH KẾT NỐI WI-FI VÀ GOOGLE SHEETS
 // ==========================================
-#define WIFI_SSID           "Ngọc Quân"            // Tên mạng WiFi
-#define WIFI_PASSWORD       "hihihihi"             // Mật khẩu WiFi
+#define WIFI_SSID           "VIETSET_TECH"            // Tên mạng WiFi
+#define WIFI_PASSWORD       "vs68686868"              // Mật khẩu WiFi
 #define WIFI_TIMEOUT_MS     10000                     // Thời gian chờ kết nối WiFi (10s)
 
 // URL Web App của Google Apps Script (Đã triển khai dưới dạng "Anyone" có quyền truy cập)
 // Định dạng: https://script.google.com/macros/s/AKfycbx.../exec
-#define GOOGLE_SCRIPT_URL   "https://script.google.com/macros/s/AKfycbxJlQo9Z1cOroVHqJxotF6mKd8FkJtTCFPjqmq_s0UsjId7nlcxa4Qxy1OfOK9DbOse/exec"
+#define GOOGLE_SCRIPT_URL   "https://script.google.com/macros/s/AKfycbxuSZXuvJoOXOqqqvjqWcDfzP00dxc8SZE6Ki6EnDkNW4LDGfPwWnN7KbJJmZQrC1HI/exec"
 
 // ==========================================
 // 2. ĐỊNH NGHĨA CHÂN NGOẠI VI (PINOUT ESP32 30-PIN)

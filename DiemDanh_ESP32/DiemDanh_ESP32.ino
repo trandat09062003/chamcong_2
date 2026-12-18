@@ -14,7 +14,9 @@
  */
 
 #include <WiFi.h>
+#include <Preferences.h>
 #include <ESPmDNS.h>
+#include <WebServer.h>
 #include <HTTPClient.h>
 #include <WiFiClientSecure.h>
 #include <Wire.h>
@@ -27,6 +29,8 @@
 #include <ArduinoJson.h>
 
 #include "config.h"
+WebServer server(80);
+Preferences prefs;
 #include "students_db.h"
 
 // ==========================================
@@ -602,10 +606,18 @@ void processFingerprintScanning() {
     // Cập nhật mốc thời gian điểm danh mới nhất
     updateStudentAttendanceTime(student);
   } else {
-    // Trường hợp ID có trên cảm biến nhưng chưa khai báo tên
-    snprintf(mssvStr, sizeof(mssvStr), "SV_%03d", matchedId);
-    snprintf(nameStr, sizeof(nameStr), "Sinh Vien %d", matchedId);
-    strncpy(classStr, "-", sizeof(classStr));
+    // Trường hợp ID có trên cảm biến nhưng chưa khai báo trong students_db.h -> đọc từ Preferences (Web)
+    prefs.begin("students", true);
+    String pMssv = prefs.getString(("m" + String(matchedId)).c_str(), "");
+    String pName = prefs.getString(("n" + String(matchedId)).c_str(), "");
+    String pCls  = prefs.getString(("c" + String(matchedId)).c_str(), "");
+    prefs.end();
+    if (pMssv.length() > 0) strncpy(mssvStr, pMssv.c_str(), sizeof(mssvStr));
+    else snprintf(mssvStr, sizeof(mssvStr), "SV_%03d", matchedId);
+    if (pName.length() > 0) strncpy(nameStr, pName.c_str(), sizeof(nameStr));
+    else snprintf(nameStr, sizeof(nameStr), "Sinh Vien %d", matchedId);
+    if (pCls.length() > 0) strncpy(classStr, pCls.c_str(), sizeof(classStr));
+    else strncpy(classStr, "-", sizeof(classStr));
   }
 
   // Lấy thời gian từ RTC DS3231
@@ -668,6 +680,79 @@ void updateIdleDisplay() {
 
   lcd.setCursor(0, 1);
   lcd.print("Dat tay diem danh");
+}
+
+void setupWebServer() {
+  server.on("/", HTTP_GET, []() {
+    String html = "<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>";
+    html += "<title>Diem Danh Van Tay ESP32</title>";
+    html += "<style>body{font-family:sans-serif;max-width:480px;margin:20px auto;padding:15px;background:#f5f5f5;}";
+    html += ".card{background:#fff;padding:15px;border-radius:10px;margin-bottom:15px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}";
+    html += "input,button{width:100%;padding:10px;margin:6px 0;box-sizing:border-box;border-radius:6px;border:1px solid #ccc;}";
+    html += "button{background:#1976d2;color:#fff;border:none;font-weight:bold;cursor:pointer;}";
+    html += "button.del{background:#d32f2f;} button.sync{background:#2e7d32;}</style></head><body>";
+    html += "<h2>He Thong Diem Danh ESP32</h2>";
+    html += "<div class='card'><b>Trang thai:</b><br>";
+    html += "WiFi: " + String(WiFi.status() == WL_CONNECTED ? "Da ket noi (" + WiFi.localIP().toString() + ")" : "Offline") + "<br>";
+    html += "SD Card: " + String(isSdCardReady ? "OK" : "Loi") + " | RTC: " + String(isRtcReady ? "OK" : "Loi") + "</div>";
+    html += "<div class='card'><h3>Dang ky van tay moi</h3>";
+    html += "<input id='eid' type='number' min='1' max='127' placeholder='Nhap ID (1 - 127)'>";
+    html += "<input id='emssv' type='text' placeholder='Nhap MSSV (VD: 20110002)'>";
+    html += "<input id='ename' type='text' placeholder='Nhap Ho va Ten'>";
+    html += "<input id='ecls' type='text' placeholder='Nhap Lop hoc (VD: DTVT-K18)'>";
+    html += "<button onclick=\"fetch('/enroll?id='+document.getElementById('eid').value+'&mssv='+encodeURIComponent(document.getElementById('emssv').value)+'&name='+encodeURIComponent(document.getElementById('ename').value)+'&cls='+encodeURIComponent(document.getElementById('ecls').value)).then(r=>r.text()).then(t=>{alert(t);location.reload();})\">Dang ky ngay</button></div>";
+    html += "<div class='card'><h3>Xoa van tay</h3>";
+    html += "<input id='did' type='number' min='1' max='127' placeholder='Nhap ID can xoa'>";
+    html += "<button class='del' onclick=\"fetch('/delete?id='+document.getElementById('did').value).then(r=>r.text()).then(t=>alert(t))\">Xoa ID</button></div>";
+    html += "<div class='card'><button class='sync' onclick=\"fetch('/sync').then(r=>r.text()).then(t=>alert(t))\">Dong bo Google Sheets</button>";
+    html += "<button class='del' onclick=\"if(confirm('Xoa SACH van tay va thong tin?'))fetch('/clearall').then(r=>r.text()).then(t=>{alert(t);location.reload();})\">Xoa TAT CA van tay &amp; thong tin</button></div>";
+    html += "<div class='card'><h3>Danh sach da dang ky</h3><table style='width:100%;border-collapse:collapse;font-size:14px;'><tr style='background:#eee;text-align:left;'><th>ID</th><th>MSSV</th><th>Ho Ten</th><th>Lop</th></tr>";
+    prefs.begin("students", true);
+    for (int i = 1; i <= 127; i++) {
+      String n = prefs.getString(("n" + String(i)).c_str(), "");
+      if (n.length() > 0) {
+        String m = prefs.getString(("m" + String(i)).c_str(), "-");
+        String c = prefs.getString(("c" + String(i)).c_str(), "-");
+        html += "<tr><td style='border-top:1px solid #ddd;padding:6px;'>" + String(i) + "</td><td style='border-top:1px solid #ddd;padding:6px;'>" + m + "</td><td style='border-top:1px solid #ddd;padding:6px;'>" + n + "</td><td style='border-top:1px solid #ddd;padding:6px;'>" + c + "</td></tr>";
+      }
+    }
+    prefs.end();
+    html += "</table></div></body></html>";
+    server.send(200, "text/html", html);
+  });
+
+  server.on("/enroll", HTTP_GET, []() {
+    if (!server.hasArg("id")) { server.send(400, "text/plain", "Thieu tham so id"); return; }
+    int id = server.arg("id").toInt();
+    if (id < 1 || id > 127) { server.send(400, "text/plain", "ID phai tu 1 den 127"); return; }
+    prefs.begin("students", false);
+    if (server.hasArg("mssv") && server.arg("mssv").length() > 0) prefs.putString(("m" + String(id)).c_str(), server.arg("mssv"));
+    if (server.hasArg("name") && server.arg("name").length() > 0) prefs.putString(("n" + String(id)).c_str(), server.arg("name"));
+    if (server.hasArg("cls")  && server.arg("cls").length()  > 0) prefs.putString(("c" + String(id)).c_str(), server.arg("cls"));
+    prefs.end();
+    server.send(200, "text/plain", "Da luu thong tin! Hay dat ngon tay len cam bien de dang ky.");
+    enterEnrollMode();
+    lcd.clear();
+  });
+
+  server.on("/delete", HTTP_GET, []() {
+    if (!server.hasArg("id")) { server.send(400, "text/plain", "Thieu tham so id"); return; }
+    int id = server.arg("id").toInt();
+    uint8_t p = finger.deleteModel(id);
+    if (p == FINGERPRINT_OK) server.send(200, "text/plain", "Da xoa thanh cong ID " + String(id));
+    else server.send(500, "text/plain", "Loi xoa ID " + String(id));
+  });
+
+  server.on("/clearall", HTTP_GET, []() {
+    prefs.begin("students", false);
+    prefs.clear();
+    prefs.end();
+    if (finger.emptyDatabase() == FINGERPRINT_OK) server.send(200, "text/plain", "Da xoa SACH toan bo van tay va thong tin!");
+    else server.send(500, "text/plain", "Da xoa thong tin, loi xoa bo nho cam bien!");
+  });
+
+  server.begin();
+  Serial.println(F("[WEB] WebServer da khoi dong tai port 80"));
 }
 
 // ==========================================
@@ -755,9 +840,10 @@ void setup() {
 
   if (WiFi.status() == WL_CONNECTED) {
     digitalWrite(LED_YELLOW_PIN, HIGH); // Báo WiFi đã kết nối thành công ngay lập tức
-    if (MDNS.begin("chamcong")) {
-      Serial.println(F("[WEB] Truy cap web tai: http://chamcong.local"));
+    if (MDNS.begin("diemdanh")) {
+      Serial.println(F("[WEB] Truy cap web tai: http://diemdanh.local"));
     }
+    setupWebServer();
     Serial.printf("\n[WIFI] Ket noi THANH CONG! IP: %s\n", WiFi.localIP().toString().c_str());
     lcd.setCursor(0, 1);
     lcd.print("WiFi Connected!");
@@ -777,7 +863,7 @@ void setup() {
     lcd.setCursor(0, 1);
     lcd.print("Offline Mode!");
     WiFi.mode(WIFI_AP);
-    WiFi.softAP("ChamCong_ESP32", "12345678"); // Chỉ phát WiFi dự phòng khi mất mạng
+    WiFi.softAP("DiemDanh_ESP32", "12345678"); // Chỉ phát WiFi dự phòng khi mất mạng
     beepWarning();
     delay(1500);
   }
@@ -789,6 +875,7 @@ void setup() {
 // VÒNG LẶP CHÍNH (LOOP)
 // ==========================================
 void loop() {
+  server.handleClient();
   bool wifiOk = (WiFi.status() == WL_CONNECTED);
   digitalWrite(LED_YELLOW_PIN, wifiOk ? HIGH : LOW); // Có WiFi -> Chỉ Vàng sáng
   digitalWrite(LED_RED_PIN, wifiOk ? LOW : HIGH);     // Mất WiFi -> Chỉ Xanh sáng
