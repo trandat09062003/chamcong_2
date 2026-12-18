@@ -66,7 +66,7 @@ Vào **Sketch → Include Library → Manage Libraries...** (hoặc nhấn `Ctrl
 
 1. Tạo một file **Google Sheets** mới trên Google Drive, đặt tên một trang tính (tab) là **`Danh_Sach`**.
 2. Trên thanh menu của Google Sheets, chọn **Tiện ích mở rộng (Extensions) → Apps Script**.
-3. Xóa code mặc định trong trình soạn thảo, copy toàn bộ nội dung file `ChamCong_ESP32/GoogleAppsScript.js` dán vào và lưu lại (`Ctrl + S`).
+3. Xóa code mặc định trong trình soạn thảo, copy toàn bộ nội dung file `DiemDanh_ESP32/GoogleAppsScript.js` dán vào và lưu lại (`Ctrl + S`).
 4. Chọn **Triển khai (Deploy) → Tạo triển khai mới (New deployment)**:
    - Loại: **Ứng dụng web (Web app)**.
    - Thực thi dưới dạng: **Tôi (Me)**.
@@ -77,7 +77,7 @@ Vào **Sketch → Include Library → Manage Libraries...** (hoặc nhấn `Ctrl
 
 ## 5. Cấu hình và nạp code lên ESP32
 
-1. Mở file `ChamCong_ESP32/ChamCong_ESP32.ino` bằng Arduino IDE.
+1. Mở file `DiemDanh_ESP32/DiemDanh_ESP32.ino` bằng Arduino IDE.
 2. Mở tab `config.h` và chỉnh sửa các thông số:
    - `WIFI_SSID`: Tên mạng Wi-Fi.
    - `WIFI_PASSWORD`: Mật khẩu Wi-Fi.
@@ -100,8 +100,9 @@ Vào **Sketch → Include Library → Manage Libraries...** (hoặc nhấn `Ctrl
   3. Nhấn `BT2` để xác nhận xóa ID đang chọn.
 
 ### Truy cập Web quản lý nội bộ
-- Kết nối vào cùng mạng Wi-Fi với ESP32 (xem IP trên Serial Monitor) hoặc kết nối trực tiếp vào Wi-Fi do ESP32 phát ra:
-  - Tên Wi-Fi: `ChamCong_ESP32` | Mật khẩu: `12345678`
+- Khi ESP32 đã kết nối Wi-Fi thành công, truy cập trực tiếp tại địa chỉ: **`http://diemdanh.local`** (hoặc gõ IP hiển thị trên Serial Monitor).
+- Khi mất Wi-Fi, ESP32 tự phát Wi-Fi dự phòng:
+  - Tên Wi-Fi: `DiemDanh_ESP32` | Mật khẩu: `12345678`
   - Truy cập trình duyệt tại địa chỉ: `http://192.168.4.1`
 
 ### Quy ước đèn LED và còi báo
